@@ -1,0 +1,613 @@
+#EXTM3U
+#EXTINF:-1 tvg-id="adrenalina-sports-network" tvg-logo="https://logo.m3uassets.com/adrenalinasportsnetwork.png" group-title="México",Adrenalina Sports Network
+http://iptvgo.cc/live/Will1/Will1/7902.m3u8
+#EXTINF:-1 tvg-id="adrenalina-sports-network-mx-uhd" tvg-logo="https://logo.m3uassets.com/adrenalinasportsnetwork.png" group-title="México",Adrenalina Sports Network MX UHD
+http://iptvgo.cc/live/Will1/Will1/716596.m3u8
+#EXTINF:-1 tvg-id="aym-sports-hd" tvg-logo="https://logo.m3uassets.com/aymsports.png" group-title="México",AYM Sports HD
+http://iptvgo.cc/live/Will1/Will1/716842.m3u8
+#EXTINF:-1 tvg-id="aym-sports-mx-uhd" tvg-logo="https://logo.m3uassets.com/aymsports.png" group-title="México",AYM Sports MX UHD
+http://iptvgo.cc/live/Will1/Will1/716592.m3u8
+#EXTINF:-1 tvg-id="aym-sports-uhd" tvg-logo="https://logo.m3uassets.com/aymsports.png" group-title="México",Aym Sports UHD
+http://iptvgo.cc/live/Will1/Will1/716841.m3u8
+#EXTINF:-1 tvg-id="bein-sports-xtra-n-mx" tvg-logo="https://logo.m3uassets.com/beinsportsxtra.png" group-title="México",Bein Sports Xtra Ñ MX
+http://iptvgo.cc/live/Will1/Will1/716600.m3u8
+#EXTINF:-1 tvg-id="claro-sports-la-liga-mx" tvg-logo="https://logo.m3uassets.com/clarosports.png" group-title="México",Claro SPORTS (La Liga) MX
+http://iptvgo.cc/live/Will1/Will1/716591.m3u8
+#EXTINF:-1 tvg-id="espn" tvg-logo="https://logo.m3uassets.com/espn.png" group-title="México",ESPN
+http://iptvgo.cc/live/Will1/Will1/7906.m3u8
+#EXTINF:-1 tvg-id="espn-1-mexico" tvg-logo="" group-title="México",ESPN 1 (México)
+http://m3u.tvcluboficial.com/free/ReachBot/Kip/401.m3u8
+#EXTINF:-1 tvg-id="espn-2" tvg-logo="https://logo.m3uassets.com/espn2.png" group-title="México",ESPN 2
+http://iptvgo.cc/live/Will1/Will1/7905.m3u8
+#EXTINF:-1 tvg-id="espn-2-mexico" tvg-logo="" group-title="México",ESPN 2 (México)
+http://m3u.tvcluboficial.com/free/ReachBot/Kip/378.m3u8
+#EXTINF:-1 tvg-id="espn-2-hd" tvg-logo="https://logo.m3uassets.com/espn2.png" group-title="México",ESPN 2 HD
+http://iptvgo.cc/live/Will1/Will1/716745.m3u8
+#EXTINF:-1 tvg-id="espn-3" tvg-logo="https://logo.m3uassets.com/espn3.png" group-title="México",ESPN 3
+http://iptvgo.cc/live/Will1/Will1/7904.m3u8
+#EXTINF:-1 tvg-id="espn-3-mexico" tvg-logo="" group-title="México",ESPN 3 (México)
+http://m3u.tvcluboficial.com/free/ReachBot/Kip/1110.m3u8
+#EXTINF:-1 tvg-id="espn-3-hd" tvg-logo="https://logo.m3uassets.com/espn3.png" group-title="México",ESPN 3 HD
+http://iptvgo.cc/live/Will1/Will1/716744.m3u8
+#EXTINF:-1 tvg-id="espn-4" tvg-logo="https://www.izzigo.tv/images/repository/895/15603895-LOGO-m.png" group-title="México",ESPN 4
+http://iptvgo.cc/live/Will1/Will1/7903.m3u8
+#EXTINF:-1 tvg-id="espn-4-hd" tvg-logo="https://logo.m3uassets.com/espn4.png" group-title="México",ESPN 4 HD
+http://iptvgo.cc/live/Will1/Will1/716743.m3u8
+#EXTINF:-1 tvg-id="espn-4-mx-solo-eventos" tvg-logo="https://i.blogs.es/2ccaa3/vix-/1366_2000.jpeg" group-title="México",ESPN 4 MX (solo eventos)
+http://iptvgo.cc/live/Will1/Will1/716599.m3u8
+#EXTINF:-1 tvg-id="espn-hd" tvg-logo="https://logo.m3uassets.com/01espn.png" group-title="México",ESPN HD
+http://iptvgo.cc/live/Will1/Will1/716746.m3u8
+#EXTINF:-1 tvg-id="fox-sports" tvg-logo="https://logo.m3uassets.com/foxsports.png" group-title="México",Fox Sports
+http://iptvgo.cc/live/Will1/Will1/7909.m3u8
+#EXTINF:-1 tvg-id="fox-sports-1" tvg-logo="https://logo.m3uassets.com/foxsports.png" group-title="México",Fox Sports 1
+http://iptvgo.cc/live/Will1/Will1/716733.m3u8
+#EXTINF:-1 tvg-id="fox-sports-1-mexico" tvg-logo="" group-title="México",FOX Sports 1 (México)
+http://m3u.tvcluboficial.com/free/ReachBot/Kip/456.m3u8
+#EXTINF:-1 tvg-id="fox-sports-2" tvg-logo="https://logo.m3uassets.com/foxsports.png" group-title="México",Fox Sports 2
+http://iptvgo.cc/live/Will1/Will1/716732.m3u8
+#EXTINF:-1 tvg-id="fox-sports-2-mexico" tvg-logo="" group-title="México",FOX Sports 2 (México)
+http://m3u.tvcluboficial.com/free/ReachBot/Kip/441.m3u8
+#EXTINF:-1 tvg-id="fox-sports-2-hd" tvg-logo="https://logo.m3uassets.com/foxsports.png" group-title="México",FOX Sports 2 HD
+http://iptvgo.cc/live/Will1/Will1/716738.m3u8
+#EXTINF:-1 tvg-id="fox-sports-3" tvg-logo="https://logo.m3uassets.com/foxsports.png" group-title="México",Fox Sports 3
+http://iptvgo.cc/live/Will1/Will1/716731.m3u8
+#EXTINF:-1 tvg-id="fox-sports-3-mexico" tvg-logo="" group-title="México",FOX Sports 3 (México)
+http://m3u.tvcluboficial.com/free/ReachBot/Kip/448.m3u8
+#EXTINF:-1 tvg-id="fox-sports-3-hd" tvg-logo="https://logo.m3uassets.com/foxsports.png" group-title="México",FOX Sports 3 HD
+http://iptvgo.cc/live/Will1/Will1/716736.m3u8
+#EXTINF:-1 tvg-id="fox-sports-hd" tvg-logo="https://logo.m3uassets.com/foxsports.png" group-title="México",FOX Sports HD
+http://iptvgo.cc/live/Will1/Will1/716741.m3u8
+#EXTINF:-1 tvg-id="fox-sports-premium" tvg-logo="https://logo.m3uassets.com/foxsportspremium.png" group-title="México",FOX Sports Premium
+http://iptvgo.cc/live/Will1/Will1/716601.m3u8
+#EXTINF:-1 tvg-id="fox-sports-premium-hd" tvg-logo="https://logo.m3uassets.com/foxsports.png" group-title="México",Fox Sports Premium HD
+http://iptvgo.cc/live/Will1/Will1/716735.m3u8
+#EXTINF:-1 tvg-id="hi-sports" tvg-logo="https://logo.m3uassets.com/sports.png" group-title="México",Hi Sports
+http://iptvgo.cc/live/Will1/Will1/837277.m3u8
+#EXTINF:-1 tvg-id="itv-deportes-hd" tvg-logo="https://logo.m3uassets.com/itvdeportes.png" group-title="México",ITV Deportes HD
+http://iptvgo.cc/live/Will1/Will1/716789.m3u8
+#EXTINF:-1 tvg-id="itv-deportes-mx" tvg-logo="https://logo.m3uassets.com/itvdeportes.png" group-title="México",ITV Deportes MX
+http://iptvgo.cc/live/Will1/Will1/716734.m3u8
+#EXTINF:-1 tvg-id="las-i-latin-american-sports" tvg-logo="https://logo.m3uassets.com/latinamericansportsusa.png" group-title="México",LAS I Latin American Sports
+http://iptvgo.cc/live/Will1/Will1/837276.m3u8
+#EXTINF:-1 tvg-id="px-sports" tvg-logo="https://logo.m3uassets.com/pxsports.png" group-title="México",PX Sports
+http://iptvgo.cc/live/Will1/Will1/837278.m3u8
+#EXTINF:-1 tvg-id="sky-sports-1" tvg-logo="https://logo.m3uassets.com/skysport1.png" group-title="México",Sky Sports 1
+http://iptvgo.cc/live/Will1/Will1/716597.m3u8
+#EXTINF:-1 tvg-id="teleformula-hd" tvg-logo="https://logo.m3uassets.com/teleformula.png" group-title="México",Teleformula HD
+http://iptvgo.cc/live/Will1/Will1/716768.m3u8
+#EXTINF:-1 tvg-id="teleformula-mx-uhd" tvg-logo="https://logo.m3uassets.com/teleformula.png" group-title="México",Teleformula MX UHD
+http://iptvgo.cc/live/Will1/Will1/716767.m3u8
+#EXTINF:-1 tvg-id="teleformula-uhd" tvg-logo="https://logo.m3uassets.com/teleformula.png" group-title="México",Teleformula UHD
+http://iptvgo.cc/live/Will1/Will1/716767.m3u8
+#EXTINF:-1 tvg-id="tv-en-vivo-la-liga" tvg-logo="https://logo.m3uassets.com/mtvenvivo.png" group-title="México",TV en VIVO (La Liga)
+http://iptvgo.cc/live/Will1/Will1/716588.m3u8
+#EXTINF:-1 tvg-id="tv-en-vivo-la-liga-mx" tvg-logo="https://logo.m3uassets.com/mtvenvivo.png" group-title="México",TV en VIVO (La Liga) MX
+http://iptvgo.cc/live/Will1/Will1/716588.m3u8
+#EXTINF:-1 tvg-id="bbc-world-news-mx" tvg-logo="https://logo.m3uassets.com/bbcworldnews.png" group-title="México",BBC World News MX
+http://iptvgo.cc/live/Will1/Will1/716637.m3u8
+#EXTINF:-1 tvg-id="canal-10-noticias-hd" tvg-logo="https://logo.m3uassets.com/247canaldenoticias.png" group-title="México",Canal 10 NOTICIAS (HD)
+http://iptvgo.cc/live/Will1/Will1/716828.m3u8
+#EXTINF:-1 tvg-id="canal-14-noticias-hd" tvg-logo="https://logo.m3uassets.com/247canaldenoticias.png" group-title="México",CANAL 14 Noticias HD
+http://iptvgo.cc/live/Will1/Will1/716825.m3u8
+#EXTINF:-1 tvg-id="cnn-en-espanol" tvg-logo="http://xplatinmedia.com:8080/images/3e0a2a56f4352734ac938b40c7f3cd32.png" group-title="México",CNN en Español
+http://iptvgo.cc/live/Will1/Will1/7857.m3u8
+#EXTINF:-1 tvg-id="dw-noticias-mx" tvg-logo="https://logo.m3uassets.com/c7noticias.png" group-title="México",DW Noticias MX
+http://iptvgo.cc/live/Will1/Will1/716593.m3u8
+#EXTINF:-1 tvg-id="estrella-news-uhd" tvg-logo="https://logo.m3uassets.com/estrellanews.png" group-title="México",Estrella News UHD
+http://iptvgo.cc/live/Will1/Will1/716795.m3u8
+#EXTINF:-1 tvg-id="excelsior-tv" tvg-logo="https://logo.m3uassets.com/excelsiortv.png" group-title="México",Excélsior TV
+http://iptvgo.cc/live/Will1/Will1/837273.m3u8
+#EXTINF:-1 tvg-id="foro-tv" tvg-logo="https://logo.m3uassets.com/forotv.png" group-title="México",Foro TV
+http://m3u.tvcluboficial.com/free/ReachBot/Kip/429.m3u8
+#EXTINF:-1 tvg-id="foro-tv-mx-uhd" tvg-logo="https://logo.m3uassets.com/forotv.png" group-title="México",Foro TV MX UHD
+http://iptvgo.cc/live/Will1/Will1/716865.m3u8
+#EXTINF:-1 tvg-id="foro-tv-uhd" tvg-logo="https://logo.m3uassets.com/forotv.png" group-title="México",Foro TV UHD
+http://iptvgo.cc/live/Will1/Will1/716865.m3u8
+#EXTINF:-1 tvg-id="fox-news" tvg-logo="https://logo.m3uassets.com/foxnewsf.png" group-title="México",FOX News
+http://iptvgo.cc/live/Will1/Will1/716632.m3u8
+#EXTINF:-1 tvg-id="milenio-noticias-mx" tvg-logo="https://www.milenio.com/bundles/camusassets/images/milenio_monograma.jpg" group-title="México",Milenio Noticias MX
+http://iptvgo.cc/live/Will1/Will1/716582.m3u8
+#EXTINF:-1 tvg-id="mileniotv-uhd" tvg-logo="https://logo.m3uassets.com/mileniotv.png" group-title="México",MilenioTV UHD
+http://iptvgo.cc/live/Will1/Will1/716783.m3u8
+#EXTINF:-1 tvg-id="n-foro" tvg-logo="https://logo.m3uassets.com/forotv.png" group-title="México",N+ Foro
+http://iptvgo.cc/live/Will1/Will1/7819.m3u8
+#EXTINF:-1 tvg-id="telemundo-noticias-hd" tvg-logo="https://seeklogo.com/images/U/univision-noticias-logo-10987FEBCB-seeklogo.com.png" group-title="México",Telemundo Noticias HD
+http://iptvgo.cc/live/Will1/Will1/716763.m3u8
+#EXTINF:-1 tvg-id="adn40" tvg-logo="https://raw.githubusercontent.com/CINECITY2023/cinecity/refs/heads/cinecity.net/logos/canales-internacionales/CHadn40mexico.png" group-title="México",ADN40
+https://mdstrm.com/live-stream-playlist/60b578b060947317de7b57ac.m3u8
+#EXTINF:-1 tvg-id="azteca-internacional" tvg-logo="https://raw.githubusercontent.com/CINECITY2023/cinecity/refs/heads/cinecity.net/logos/canales-internacionales/CHaztecalnternacionalmexico.png" group-title="México",Azteca Internacional
+https://azt-mun.otteravision.com/azt/mun/mun_360p.m3u8
+#EXTINF:-1 tvg-id="canal-once" tvg-logo="https://raw.githubusercontent.com/CINECITY2023/cinecity/refs/heads/cinecity.net/logos/canales-internacionales/CHcanaloncemexico.png" group-title="México",Canal Once
+https://vivo.canaloncelive.tv/oncedos/ngrp:pruebachunks_all/.m3u8
+#EXTINF:-1 tvg-id="estrella-tv" tvg-logo="https://raw.githubusercontent.com/CINECITY2023/cinecity/refs/heads/cinecity.net/logos/canales-internacionales/CHestrellatvmexico.png" group-title="México",Estrella TV
+https://estrellatv-oando.amagi.tv/playlist.m3u8
+#EXTINF:-1 tvg-id="imagen-tv" tvg-logo="https://raw.githubusercontent.com/CINECITY2023/cinecity/refs/heads/cinecity.net/logos/canales-internacionales/CHimagentvmexico.png" group-title="México",Imagen TV
+https://igd-it-runtime.otteravision.com/igd/it/it_360.m3u8
+#EXTINF:-1 tvg-id="las-estrellas" tvg-logo="https://logo.m3uassets.com/lasestrellas.png" group-title="México",Las Estrellas
+http://m3u.tvcluboficial.com/free/ReachBot/Kip/118.m3u8
+#EXTINF:-1 tvg-id="las-estrellas-senal-2" tvg-logo="https://logo.m3uassets.com/lasestrellas.png" group-title="México",Las Estrellas · señal 2
+http://m3u.tvcluboficial.com/free/ReachBot/Kip/114.m3u8
+#EXTINF:-1 tvg-id="mexiquense" tvg-logo="https://raw.githubusercontent.com/CINECITY2023/cinecity/refs/heads/cinecity.net/logos/canales-internacionales/CHmexiquensemexico.png" group-title="México",Mexiquense
+https://5fe2654d6127d.streamlock.net/mexiquense/videomexiquense/playlist.m3u8?wmsAuthSign=c2VydmVyX3RpbWU9My8yMS8yMDI1IDg6MTg6MjcgQU0maGFzaF92YWx1ZT1CRVNhbDJmY1N4SSsxbDBDcEpaNWtnPT0mdmFsaWRtaW51dGVzPTUmaWQ9
+#EXTINF:-1 tvg-id="pluraltv" tvg-logo="https://raw.githubusercontent.com/CINECITY2023/cinecity/refs/heads/cinecity.net/logos/canales-internacionales/CHpluraltvmexico.png" group-title="México",PluralTV
+https://live-scjn.ovp-vivaro.digital/ovp-origin/638a22b47746d/playlist.m3u8
+#EXTINF:-1 tvg-id="rcg-media" tvg-logo="https://raw.githubusercontent.com/CINECITY2023/cinecity/refs/heads/cinecity.net/logos/canales-internacionales/CHrcgmediamexico.png" group-title="México",RCG Media
+https://video1.getstreamhosting.com:1936/8172/8172/playlist.m3u8
+#EXTINF:-1 tvg-id="teleplay" tvg-logo="https://raw.githubusercontent.com/CINECITY2023/cinecity/refs/heads/cinecity.net/logos/canales-internacionales/CHteleplaymexico.png" group-title="México",Teleplay
+https://player.tvstream.mx/livestream/teleplay/livesd/playlist.m3u8
+#EXTINF:-1 tvg-id="tv-migrante" tvg-logo="https://raw.githubusercontent.com/CINECITY2023/cinecity/refs/heads/cinecity.net/logos/canales-internacionales/CHtvmigrantemexico.png" group-title="México",TV Migrante
+https://s5.mexside.net:1936/tvmigrante/tvmigrante/playlist.m3u8
+#EXTINF:-1 tvg-id="tv-migrante-senal-2" tvg-logo="https://raw.githubusercontent.com/CINECITY2023/cinecity/refs/heads/cinecity.net/logos/canales-internacionales/CHtvmigrantemexico.png" group-title="México",TV Migrante · señal 2
+http://iptvgo.cc/live/Will1/Will1/837279.m3u8
+#EXTINF:-1 tvg-id="tv-unam" tvg-logo="https://raw.githubusercontent.com/CINECITY2023/cinecity/refs/heads/cinecity.net/logos/canales-internacionales/CHtvunammexico.png" group-title="México",TV Unam
+https://5e50264bd6766.streamlock.net/tvunam/videotvunam/chunklist_w1404092117_DVR.m3u8
+#EXTINF:-1 tvg-id="hola-tv" tvg-logo="https://logo.m3uassets.com/holatv.png" group-title="México",¡Hola! TV
+http://iptvgo.cc/live/Will1/Will1/7680.m3u8
+#EXTINF:-1 tvg-id="prende" tvg-logo="https://logo.m3uassets.com/aprendetv.png" group-title="México",@prende
+http://iptvgo.cc/live/Will1/Will1/837275.m3u8
+#EXTINF:-1 tvg-id="a-7-2-hd" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/1/11/Logo_a%2B_%28canal%29.svg/1200px-Logo_a%2B_%28canal%29.svg.png" group-title="México",A + 7.2 HD
+http://iptvgo.cc/live/Will1/Will1/716849.m3u8
+#EXTINF:-1 tvg-id="a-mas-tv-hd" tvg-logo="https://logo.m3uassets.com/mstv.png" group-title="México",a más + TV HD
+http://iptvgo.cc/live/Will1/Will1/716848.m3u8
+#EXTINF:-1 tvg-id="a-7-2-uhd" tvg-logo="https://tvazteca.brightspotcdn.com/c1/59/8bfec2044396b3519784ef411d21/logo-pag-bn..png" group-title="México",A+ 7.2 UHD
+http://iptvgo.cc/live/Will1/Will1/716847.m3u8
+#EXTINF:-1 tvg-id="adn-40" tvg-logo="https://logo.m3uassets.com/adn40.png" group-title="México",ADN 40
+http://m3u.tvcluboficial.com/free/ReachBot/Kip/20.m3u8
+#EXTINF:-1 tvg-id="adn-40-hd" tvg-logo="https://logo.m3uassets.com/adn40.png" group-title="México",ADN 40 HD
+http://iptvgo.cc/live/Will1/Will1/716846.m3u8
+#EXTINF:-1 tvg-id="adn40-uhd" tvg-logo="https://logo.m3uassets.com/adn40.png" group-title="México",ADN40 UHD
+http://iptvgo.cc/live/Will1/Will1/716844.m3u8
+#EXTINF:-1 tvg-id="alcarria-tv-hd" tvg-logo="https://logo.m3uassets.com/alcarriatv.png" group-title="México",Alcarria TV HD
+http://iptvgo.cc/live/Will1/Will1/716843.m3u8
+#EXTINF:-1 tvg-id="az-clic-hd" tvg-logo="https://logo.m3uassets.com/azcinema.png" group-title="México",Az Clic HD
+http://iptvgo.cc/live/Will1/Will1/716839.m3u8
+#EXTINF:-1 tvg-id="az-corazon-hd" tvg-logo="https://logo.m3uassets.com/ewtn.png" group-title="México",Az Corazón HD
+http://iptvgo.cc/live/Will1/Will1/716838.m3u8
+#EXTINF:-1 tvg-id="az-corazon-uhd" tvg-logo="https://logo.m3uassets.com/azcorazon.png" group-title="México",Az Corazón UHD
+http://iptvgo.cc/live/Will1/Will1/716837.m3u8
+#EXTINF:-1 tvg-id="az-mundo-hd" tvg-logo="https://logo.m3uassets.com/azmundo.png" group-title="México",Az Mundo HD
+http://iptvgo.cc/live/Will1/Will1/716836.m3u8
+#EXTINF:-1 tvg-id="az-mundo-uhd" tvg-logo="https://logo.m3uassets.com/azmundo.png" group-title="México",Az Mundo UHD
+http://iptvgo.cc/live/Will1/Will1/716835.m3u8
+#EXTINF:-1 tvg-id="azteca-1-hd" tvg-logo="" group-title="México",Azteca 1 HD
+http://m3u.tvcluboficial.com/free/ReachBot/Kip/78.m3u8
+#EXTINF:-1 tvg-id="azteca-13" tvg-logo="" group-title="México",Azteca 13
+http://m3u.tvcluboficial.com/free/ReachBot/Kip/76.m3u8
+#EXTINF:-1 tvg-id="azteca-7" tvg-logo="https://logo.m3uassets.com/azteca7.png" group-title="México",Azteca 7
+http://m3u.tvcluboficial.com/free/ReachBot/Kip/71.m3u8
+#EXTINF:-1 tvg-id="azteca-7-hd" tvg-logo="https://logo.m3uassets.com/azteca7.png" group-title="México",Azteca 7 HD
+http://iptvgo.cc/live/Will1/Will1/716874.m3u8
+#EXTINF:-1 tvg-id="azteca-clic-uhd" tvg-logo="https://logo.m3uassets.com/aztecaclic.png" group-title="México",Azteca Clic UHD
+http://iptvgo.cc/live/Will1/Will1/716834.m3u8
+#EXTINF:-1 tvg-id="azteca-corazon-uhd" tvg-logo="https://logo.m3uassets.com/aztecacorazon.png" group-title="México",Azteca Corazón UHD
+http://iptvgo.cc/live/Will1/Will1/716833.m3u8
+#EXTINF:-1 tvg-id="azteca-mundo-uhd" tvg-logo="https://logo.m3uassets.com/aztecamundo.png" group-title="México",Azteca Mundo UHD
+http://iptvgo.cc/live/Will1/Will1/716832.m3u8
+#EXTINF:-1 tvg-id="azteca-uno-hd" tvg-logo="https://logo.m3uassets.com/aztecauno.png" group-title="México",Azteca Uno HD
+http://iptvgo.cc/live/Will1/Will1/716873.m3u8
+#EXTINF:-1 tvg-id="azteca-uno-internacional-hd" tvg-logo="https://logo.m3uassets.com/aztecainternacional.png" group-title="México",Azteca UNO Internacional (HD)
+http://iptvgo.cc/live/Will1/Will1/716872.m3u8
+#EXTINF:-1 tvg-id="azteca-uno-uhd" tvg-logo="https://logo.m3uassets.com/aztecauno.png" group-title="México",Azteca Uno UHD
+http://iptvgo.cc/live/Will1/Will1/716871.m3u8
+#EXTINF:-1 tvg-id="babyfirst-hd-mx" tvg-logo="https://logo.m3uassets.com/babyfirst.png" group-title="México",Babyfirst HD MX
+http://iptvgo.cc/live/Will1/Will1/716627.m3u8
+#EXTINF:-1 tvg-id="canal-10-cancun-uhd" tvg-logo="https://logo.m3uassets.com/canal10cancun.png" group-title="México",Canal 10 Cancún UHD
+http://iptvgo.cc/live/Will1/Will1/716829.m3u8
+#EXTINF:-1 tvg-id="canal-10-tv-hd" tvg-logo="https://logo.m3uassets.com/canal10.png" group-title="México",Canal 10 TV (HD)
+http://iptvgo.cc/live/Will1/Will1/716827.m3u8
+#EXTINF:-1 tvg-id="canal-11-mx-uhd" tvg-logo="https://logo.m3uassets.com/canal11.png" group-title="México",Canal 11 MX UHD
+http://iptvgo.cc/live/Will1/Will1/716826.m3u8
+#EXTINF:-1 tvg-id="canal-11-uhd" tvg-logo="https://logo.m3uassets.com/canal11.png" group-title="México",Canal 11 UHD
+http://iptvgo.cc/live/Will1/Will1/716826.m3u8
+#EXTINF:-1 tvg-id="canal-15-ilce-hd" tvg-logo="https://logo.iptveditor.com/ilcecanal15summasaberes.png" group-title="México",Canal 15 ILCE HD
+http://iptvgo.cc/live/Will1/Will1/716824.m3u8
+#EXTINF:-1 tvg-id="canal-26-va-hd" tvg-logo="https://logo.m3uassets.com/canal33tijuana.png" group-title="México",Canal 26 VA+ HD
+http://iptvgo.cc/live/Will1/Will1/716823.m3u8
+#EXTINF:-1 tvg-id="canal-28-hd" tvg-logo="https://logo.m3uassets.com/canal28.png" group-title="México",Canal 28 (HD)
+http://iptvgo.cc/live/Will1/Will1/716822.m3u8
+#EXTINF:-1 tvg-id="canal-33-tijuana-hd" tvg-logo="https://logo.iptveditor.com/canal33tijuana.png" group-title="México",Canal 33 Tijuana (HD)
+http://iptvgo.cc/live/Will1/Will1/716820.m3u8
+#EXTINF:-1 tvg-id="canal-4-hd" tvg-logo="https://logo.m3uassets.com/canal4.png" group-title="México",Canal 4 HD
+http://iptvgo.cc/live/Will1/Will1/716817.m3u8
+#EXTINF:-1 tvg-id="canal-4-televisa-myt-uhd" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/1/1b/Canal_4_TCS.png" group-title="México",CANAL 4 Televisa Myt UHD
+http://iptvgo.cc/live/Will1/Will1/716870.m3u8
+#EXTINF:-1 tvg-id="canal-44-chihuahua-uhd" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/4/45/XHIJ_TV_Canal_44_2012_Logo.png" group-title="México",Canal 44 Chihuahua UHD
+http://iptvgo.cc/live/Will1/Will1/716816.m3u8
+#EXTINF:-1 tvg-id="canal-5" tvg-logo="https://logo.m3uassets.com/canal5.png" group-title="México",Canal 5
+http://m3u.tvcluboficial.com/free/ReachBot/Kip/106.m3u8
+#EXTINF:-1 tvg-id="canal-5-hd" tvg-logo="https://logo.m3uassets.com/canal5.png" group-title="México",Canal 5 HD
+http://iptvgo.cc/live/Will1/Will1/716869.m3u8
+#EXTINF:-1 tvg-id="canal-5-hd-senal-2" tvg-logo="https://logo.m3uassets.com/canal5.png" group-title="México",Canal 5 HD · señal 2
+http://m3u.tvcluboficial.com/free/ReachBot/Kip/108.m3u8
+#EXTINF:-1 tvg-id="canal-5-uhd" tvg-logo="https://logo.m3uassets.com/canal5.png" group-title="México",Canal 5 UHD
+http://iptvgo.cc/live/Will1/Will1/716868.m3u8
+#EXTINF:-1 tvg-id="canal-6-cdmx-fhd" tvg-logo="https://logo.iptveditor.com/canal6.png" group-title="México",Canal 6 CDMX (FHD)
+http://iptvgo.cc/live/Will1/Will1/716815.m3u8
+#EXTINF:-1 tvg-id="canal-6-plus-fhd" tvg-logo="https://logo.m3uassets.com/canalplus.png" group-title="México",Canal 6 PLUS (FHD)
+http://iptvgo.cc/live/Will1/Will1/716814.m3u8
+#EXTINF:-1 tvg-id="canal-6-tecpan-hd" tvg-logo="https://logo.m3uassets.com/canal6tecpan.png" group-title="México",Canal 6 Tecpán (HD)
+http://iptvgo.cc/live/Will1/Will1/716813.m3u8
+#EXTINF:-1 tvg-id="canal-8-hd" tvg-logo="https://logo.m3uassets.com/canal8.png" group-title="México",Canal 8 HD
+http://iptvgo.cc/live/Will1/Will1/716812.m3u8
+#EXTINF:-1 tvg-id="canal-cbtv-michoacan-hd" tvg-logo="https://logo.m3uassets.com/cbtvmichoacan.png" group-title="México",Canal CBTV Michoacan HD
+http://iptvgo.cc/live/Will1/Will1/716810.m3u8
+#EXTINF:-1 tvg-id="canal-diez-cancun-hd" tvg-logo="https://logo.iptveditor.com/canaldiez.png" group-title="México",Canal DIEZ Cancún HD
+http://iptvgo.cc/live/Will1/Will1/716809.m3u8
+#EXTINF:-1 tvg-id="canal-judicial-hd" tvg-logo="https://logo.m3uassets.com/canaljudicial.png" group-title="México",Canal Judicial HD
+http://iptvgo.cc/live/Will1/Will1/716808.m3u8
+#EXTINF:-1 tvg-id="canal-novelas-viki-rakuten-uhd" tvg-logo="https://logo.m3uassets.com/rakutenviki.png" group-title="México",CANAL Novelas VIKI Rakuten UHD
+http://iptvgo.cc/live/Will1/Will1/716806.m3u8
+#EXTINF:-1 tvg-id="canal-once-hd" tvg-logo="https://logo.m3uassets.com/canalonce.png" group-title="México",Canal Once HD
+http://iptvgo.cc/live/Will1/Will1/716867.m3u8
+#EXTINF:-1 tvg-id="canal-sipse-tv-merida-hd" tvg-logo="https://logo.m3uassets.com/rakutenviki.png" group-title="México",Canal Sipse TV (Merida) HD
+http://iptvgo.cc/live/Will1/Will1/716805.m3u8
+#EXTINF:-1 tvg-id="canal-sipse-tvcun-hd" tvg-logo="https://logo.m3uassets.com/sipsetvcun81.png" group-title="México",Canal Sipse Tvcun HD
+http://iptvgo.cc/live/Will1/Will1/716804.m3u8
+#EXTINF:-1 tvg-id="canal-sony-one-novelas-mx-fhd" tvg-logo="https://logo.m3uassets.com/canalsony.png" group-title="México",Canal Sony One Novelas MX (FHD)
+http://iptvgo.cc/live/Will1/Will1/716803.m3u8
+#EXTINF:-1 tvg-id="canal-teleplay-hd" tvg-logo="https://logo.m3uassets.com/canalplay.png" group-title="México",Canal TELEPLAY HD
+http://iptvgo.cc/live/Will1/Will1/716802.m3u8
+#EXTINF:-1 tvg-id="canal-trc-hd" tvg-logo="https://logo.m3uassets.com/canaltro.png" group-title="México",Canal TRC HD
+http://iptvgo.cc/live/Will1/Will1/716801.m3u8
+#EXTINF:-1 tvg-id="canal-trc-mexico-hd" tvg-logo="https://logo.m3uassets.com/canaltro.png" group-title="México",CANAL TRC MExICO HD
+http://iptvgo.cc/live/Will1/Will1/716801.m3u8
+#EXTINF:-1 tvg-id="canal-tv-cuatro-4-1-uhd" tvg-logo="https://logo.m3uassets.com/tvcuatro41.png" group-title="México",CANAL TV Cuatro 4.1 UHD
+http://iptvgo.cc/live/Will1/Will1/716800.m3u8
+#EXTINF:-1 tvg-id="canal-tv-cuatro-4-2-uhd" tvg-logo="https://logo.m3uassets.com/tvcuatro42.png" group-title="México",CANAL TV Cuatro 4.2 UHD
+http://iptvgo.cc/live/Will1/Will1/716799.m3u8
+#EXTINF:-1 tvg-id="canal-tv-mar-la-paz-hd" tvg-logo="https://logo.m3uassets.com/tvmarlapaz.png" group-title="México",Canal TV Mar La Paz (HD)
+http://iptvgo.cc/live/Will1/Will1/716798.m3u8
+#EXTINF:-1 tvg-id="canal-u-unicable-hd" tvg-logo="https://logo.m3uassets.com/canalu.png" group-title="México",Canal U (Unicable) HD
+http://iptvgo.cc/live/Will1/Will1/716866.m3u8
+#EXTINF:-1 tvg-id="combatv" tvg-logo="https://logo.m3uassets.com/combate.png" group-title="México",CombaTV
+http://iptvgo.cc/live/Will1/Will1/837269.m3u8
+#EXTINF:-1 tvg-id="comedy-central" tvg-logo="https://logo.m3uassets.com/comedycentral.png" group-title="México",Comedy Central
+http://iptvgo.cc/live/Will1/Will1/716717.m3u8
+#EXTINF:-1 tvg-id="curiosity-uhd" tvg-logo="https://logo.m3uassets.com/curiositynow.png" group-title="México",Curiosity UHD
+http://iptvgo.cc/live/Will1/Will1/716796.m3u8
+#EXTINF:-1 tvg-id="disney-jr-mx" tvg-logo="https://logo.m3uassets.com/disneyjr.png" group-title="México",Disney JR. MX
+http://iptvgo.cc/live/Will1/Will1/716622.m3u8
+#EXTINF:-1 tvg-id="distrito-comedia" tvg-logo="https://logo.m3uassets.com/distritocomedia.png" group-title="México",Distrito Comedia
+http://iptvgo.cc/live/Will1/Will1/716714.m3u8
+#EXTINF:-1 tvg-id="distrito-comedia-senal-2" tvg-logo="https://logo.m3uassets.com/distritocomedia.png" group-title="México",Distrito Comedia · señal 2
+http://m3u.tvcluboficial.com/free/ReachBot/Kip/293.m3u8
+#EXTINF:-1 tvg-id="dreamworks-mx-uhd" tvg-logo="https://logo.m3uassets.com/dreamworks.png" group-title="México",Dreamworks MX UHD
+http://iptvgo.cc/live/Will1/Will1/716713.m3u8
+#EXTINF:-1 tvg-id="el-gourmet-fhd" tvg-logo="https://logo.m3uassets.com/elgourmet.png" group-title="México",EL Gourmet FHD
+http://iptvgo.cc/live/Will1/Will1/716643.m3u8
+#EXTINF:-1 tvg-id="europa-europa-mx-uhd" tvg-logo="https://logo.m3uassets.com/europaeuropa.png" group-title="México",Europa Europa MX UHD
+http://iptvgo.cc/live/Will1/Will1/716712.m3u8
+#EXTINF:-1 tvg-id="extra-hd" tvg-logo="https://logo.m3uassets.com/extra.png" group-title="México",Extra HD
+http://iptvgo.cc/live/Will1/Will1/716742.m3u8
+#EXTINF:-1 tvg-id="france-24-hd" tvg-logo="https://logo.m3uassets.com/24.png" group-title="México",France 24 HD
+http://iptvgo.cc/live/Will1/Will1/716787.m3u8
+#EXTINF:-1 tvg-id="garage-tv-mx-uhd" tvg-logo="https://logo.m3uassets.com/garagetv.png" group-title="México",Garage TV MX UHD
+http://iptvgo.cc/live/Will1/Will1/716641.m3u8
+#EXTINF:-1 tvg-id="garage-tv-uhd" tvg-logo="https://logo.m3uassets.com/garagetv.png" group-title="México",Garage TV UHD
+http://iptvgo.cc/live/Will1/Will1/716641.m3u8
+#EXTINF:-1 tvg-id="heraldo-tv" tvg-logo="https://www.izzigo.tv/images/repository/925/11674925-LOGO-m.png" group-title="México",Heraldo TV
+http://iptvgo.cc/live/Will1/Will1/837274.m3u8
+#EXTINF:-1 tvg-id="hln" tvg-logo="https://logo.m3uassets.com/hln.png" group-title="México",HLN
+http://iptvgo.cc/live/Will1/Will1/716630.m3u8
+#EXTINF:-1 tvg-id="hln-mx" tvg-logo="https://logo.m3uassets.com/hln.png" group-title="México",HLN MX
+http://iptvgo.cc/live/Will1/Will1/716630.m3u8
+#EXTINF:-1 tvg-id="hola-tv-mx-uhd" tvg-logo="https://logo.m3uassets.com/holatv.png" group-title="México",Hola TV MX UHD
+http://iptvgo.cc/live/Will1/Will1/716640.m3u8
+#EXTINF:-1 tvg-id="hola-tv-uhd" tvg-logo="https://logo.m3uassets.com/holatv.png" group-title="México",Hola TV UHD
+http://iptvgo.cc/live/Will1/Will1/716640.m3u8
+#EXTINF:-1 tvg-id="imagen-tv-mx-uhd" tvg-logo="https://logo.m3uassets.com/imagentv.png" group-title="México",Imagen TV MX UHD
+http://iptvgo.cc/live/Will1/Will1/716864.m3u8
+#EXTINF:-1 tvg-id="imagen-tv-uhd" tvg-logo="https://logo.m3uassets.com/imagentv.png" group-title="México",Imagen TV UHD
+http://iptvgo.cc/live/Will1/Will1/716864.m3u8
+#EXTINF:-1 tvg-id="las-estrellas-2-horas-hd" tvg-logo="https://logo.m3uassets.com/lasestrellas2horas.png" group-title="México",Las Estrellas - 2 horas HD
+http://iptvgo.cc/live/Will1/Will1/716863.m3u8
+#EXTINF:-1 tvg-id="las-estrellas-hd" tvg-logo="https://logo.m3uassets.com/lasestrellas.png" group-title="México",Las Estrellas HD
+http://iptvgo.cc/live/Will1/Will1/716862.m3u8
+#EXTINF:-1 tvg-id="las-estrellas-uhd" tvg-logo="https://logo.m3uassets.com/lasestrellas.png" group-title="México",Las Estrellas UHD
+http://iptvgo.cc/live/Will1/Will1/716860.m3u8
+#EXTINF:-1 tvg-id="latin-vevo-regional-mexicano" tvg-logo="https://e7.pngegg.com/pngimages/510/93/png-clipart-vevo-logo-music-video-youtube-logo-text-trademark.png" group-title="México",Latin Vevo Regional Mexicano
+http://iptvgo.cc/live/Will1/Will1/707007.m3u8
+#EXTINF:-1 tvg-id="maya-televison-hd" tvg-logo="http://directostv.teleame.com/wp-content/uploads/2018/07/Televisa-Puebla-en-vivo-Online.png" group-title="México",MAYA Televison HD
+http://iptvgo.cc/live/Will1/Will1/716788.m3u8
+#EXTINF:-1 tvg-id="mexico-france-24-hd" tvg-logo="https://logo.m3uassets.com/24.png" group-title="México",Mexico FRANCE 24 HD
+http://iptvgo.cc/live/Will1/Will1/716787.m3u8
+#EXTINF:-1 tvg-id="mexiquense-hd" tvg-logo="https://logo.m3uassets.com/mexiquense.png" group-title="México",Mexiquense HD
+http://iptvgo.cc/live/Will1/Will1/716786.m3u8
+#EXTINF:-1 tvg-id="mexiquense-mx-hd" tvg-logo="https://logo.m3uassets.com/mexiquense.png" group-title="México",Mexiquense MX HD
+http://iptvgo.cc/live/Will1/Will1/716786.m3u8
+#EXTINF:-1 tvg-id="mexiquense-uhd" tvg-logo="https://logo.m3uassets.com/mexiquense.png" group-title="México",Mexiquense UHD
+http://iptvgo.cc/live/Will1/Will1/716785.m3u8
+#EXTINF:-1 tvg-id="mil-sabores-hd" tvg-logo="https://milsaboresfood.com/wp-content/uploads/2023/10/LOGO-MIL-SABORES-FOOD-02.png" group-title="México",MIL Sabores HD
+http://iptvgo.cc/live/Will1/Will1/716784.m3u8
+#EXTINF:-1 tvg-id="multimedios" tvg-logo="https://logo.m3uassets.com/multimedios.png" group-title="México",Multimedios
+http://m3u.tvcluboficial.com/free/ReachBot/Kip/690.m3u8
+#EXTINF:-1 tvg-id="multimedios-laguna-hd" tvg-logo="https://logo.m3uassets.com/multimedioslaguna.png" group-title="México",Multimedios Laguna HD
+http://iptvgo.cc/live/Will1/Will1/716859.m3u8
+#EXTINF:-1 tvg-id="multimedios-monterrey" tvg-logo="" group-title="México",Multimedios Monterrey
+http://m3u.tvcluboficial.com/free/ReachBot/Kip/691.m3u8
+#EXTINF:-1 tvg-id="multimedios-plus-mx-uhd" tvg-logo="https://logo.m3uassets.com/multimediosplus.png" group-title="México",Multimedios Plus MX UHD
+http://iptvgo.cc/live/Will1/Will1/716858.m3u8
+#EXTINF:-1 tvg-id="multimedios-plus-uhd" tvg-logo="https://logo.m3uassets.com/multimediosplus.png" group-title="México",Multimedios Plus UHD
+http://iptvgo.cc/live/Will1/Will1/716858.m3u8
+#EXTINF:-1 tvg-id="multimedios-uhd" tvg-logo="https://logo.m3uassets.com/multimedios.png" group-title="México",Multimedios UHD
+http://iptvgo.cc/live/Will1/Will1/716857.m3u8
+#EXTINF:-1 tvg-id="national-geographic-fhd" tvg-logo="https://logo.m3uassets.com/nationalgeographic.png" group-title="México",National Geographic FHD
+http://iptvgo.cc/live/Will1/Will1/716638.m3u8
+#EXTINF:-1 tvg-id="nicktoons-mx-sd" tvg-logo="https://logo.iptveditor.com/nicktoons.png" group-title="México",Nicktoons MX SD
+http://iptvgo.cc/live/Will1/Will1/716615.m3u8
+#EXTINF:-1 tvg-id="novelas-y-series-hd" tvg-logo="https://logo.m3uassets.com/novaseries.png" group-title="México",Novelas y Series HD
+http://iptvgo.cc/live/Will1/Will1/716781.m3u8
+#EXTINF:-1 tvg-id="nu9ve-hd" tvg-logo="https://logo.m3uassets.com/elnu9ve.png" group-title="México",NU9VE HD
+http://iptvgo.cc/live/Will1/Will1/716780.m3u8
+#EXTINF:-1 tvg-id="nueve-san-luis-potosi-hd" tvg-logo="https://logo.m3uassets.com/nuevetv.png" group-title="México",Nueve San Luís Potosí (HD)
+http://iptvgo.cc/live/Will1/Will1/716779.m3u8
+#EXTINF:-1 tvg-id="nuevo-leon-canal-28-hd" tvg-logo="https://directostv.teleame.com/wp-content/uploads/2017/10/Canal-28-Chihuahua-en-vivo-Online.png" group-title="México",Nuevo León Canal 28 HD
+http://iptvgo.cc/live/Will1/Will1/716778.m3u8
+#EXTINF:-1 tvg-id="paramount-mx-uhd" tvg-logo="https://logo.iptveditor.com/paramount.png" group-title="México",Paramount MX UHD
+http://iptvgo.cc/live/Will1/Will1/716594.m3u8
+#EXTINF:-1 tvg-id="paramount-network-mx-hd" tvg-logo="https://logo.m3uassets.com/paramountnetwork.png" group-title="México",Paramount Network MX HD
+http://iptvgo.cc/live/Will1/Will1/716705.m3u8
+#EXTINF:-1 tvg-id="paramount-uhd" tvg-logo="https://logo.iptveditor.com/paramount.png" group-title="México",Paramount UHD
+http://iptvgo.cc/live/Will1/Will1/716594.m3u8
+#EXTINF:-1 tvg-id="plural-tv" tvg-logo="https://www.izzigo.tv/images/repository/802/19279802-LOGO-m.png" group-title="México",Plural TV
+http://iptvgo.cc/live/Will1/Will1/837272.m3u8
+#EXTINF:-1 tvg-id="quiero-tv" tvg-logo="https://logo.m3uassets.com/quierotv.png" group-title="México",Quiero TV
+http://iptvgo.cc/live/Will1/Will1/837271.m3u8
+#EXTINF:-1 tvg-id="rcg-hd" tvg-logo="https://logo.m3uassets.com/krcg.png" group-title="México",RCG (HD)
+http://iptvgo.cc/live/Will1/Will1/716776.m3u8
+#EXTINF:-1 tvg-id="rtv-veracruz-mx-uhd" tvg-logo="https://www.uv.mx/prensa/files/2021/06/240621-KARINAUV-y-RTV-1.jpg" group-title="México",RTV VERACRUZ Mx UHD
+http://iptvgo.cc/live/Will1/Will1/716774.m3u8
+#EXTINF:-1 tvg-id="rtv-veracruz-uhd" tvg-logo="https://www.uv.mx/prensa/files/2021/06/240621-KARINAUV-y-RTV-1.jpg" group-title="México",RTV Veracruz UHD
+http://iptvgo.cc/live/Will1/Will1/716774.m3u8
+#EXTINF:-1 tvg-id="set-television-canal-26-2-hd" tvg-logo="" group-title="México",SET Televisión Canal 26.2 (HD)
+http://iptvgo.cc/live/Will1/Will1/716773.m3u8
+#EXTINF:-1 tvg-id="sistema-michoacano-hd" tvg-logo="https://logo.m3uassets.com/sistemamichoacanodetv.png" group-title="México",Sistema Michoacano HD
+http://iptvgo.cc/live/Will1/Will1/716772.m3u8
+#EXTINF:-1 tvg-id="sky-one" tvg-logo="https://logo.m3uassets.com/skyone.png" group-title="México",Sky one
+http://iptvgo.cc/live/Will1/Will1/716590.m3u8
+#EXTINF:-1 tvg-id="sun-channel-hd" tvg-logo="https://logo.m3uassets.com/sunchannel.png" group-title="México",SUN Channel HD
+http://iptvgo.cc/live/Will1/Will1/716770.m3u8
+#EXTINF:-1 tvg-id="syfy-mx-uhd" tvg-logo="https://logo.m3uassets.com/syfy.png" group-title="México",Syfy MX UHD
+http://iptvgo.cc/live/Will1/Will1/716661.m3u8
+#EXTINF:-1 tvg-id="tcm-fhd" tvg-logo="https://logo.m3uassets.com/tcm.png" group-title="México",TCM FHD
+http://iptvgo.cc/live/Will1/Will1/716660.m3u8
+#EXTINF:-1 tvg-id="telemax-uhd" tvg-logo="https://logo.m3uassets.com/telemax.png" group-title="México",TeleMax UHD
+http://iptvgo.cc/live/Will1/Will1/716766.m3u8
+#EXTINF:-1 tvg-id="telemundo-hd" tvg-logo="https://logo.m3uassets.com/telemundo.png" group-title="México",Telemundo HD
+http://iptvgo.cc/live/Will1/Will1/716765.m3u8
+#EXTINF:-1 tvg-id="televisa-ciudad-puebla-fhd" tvg-logo="https://pbs.twimg.com/profile_images/378800000636492114/8d3e0c97104c58d32019743cf68f00ff_400x400.jpeghttps://pbs.twimg.com/profile_images/378800000636492114/8d3e0c97104c58d32019743cf68f00ff_400x400.jpeg" group-title="México",Televisa Ciudad Puebla(FHD)
+http://iptvgo.cc/live/Will1/Will1/716856.m3u8
+#EXTINF:-1 tvg-id="televisa-mexicali-hd" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/3/34/XHGTV.png" group-title="México",Televisa Mexicali HD
+http://iptvgo.cc/live/Will1/Will1/716855.m3u8
+#EXTINF:-1 tvg-id="televisa-monterey-hd" tvg-logo="https://logo.m3uassets.com/televisamonterrey.png" group-title="México",Televisa Monterey (HD)
+http://iptvgo.cc/live/Will1/Will1/716854.m3u8
+#EXTINF:-1 tvg-id="televisa-monterrey-hd" tvg-logo="https://logo.m3uassets.com/televisamonterrey.png" group-title="México",Televisa Monterrey HD
+http://iptvgo.cc/live/Will1/Will1/716853.m3u8
+#EXTINF:-1 tvg-id="televisa-novelas-mx-hd" tvg-logo="https://logo.m3uassets.com/telenovelas.png" group-title="México",Televisa Novelas MX HD
+http://iptvgo.cc/live/Will1/Will1/716729.m3u8
+#EXTINF:-1 tvg-id="televisa-tijuana-canal-12-hd" tvg-logo="https://static.wikia.nocookie.net/logopedia/images/0/01/XEWT12.png" group-title="México",Televisa Tijuana Canal 12 HD
+http://iptvgo.cc/live/Will1/Will1/716852.m3u8
+#EXTINF:-1 tvg-id="tl-novelas" tvg-logo="https://logo.m3uassets.com/forotv.png" group-title="México",TL novelas
+http://iptvgo.cc/live/Will1/Will1/7703.m3u8
+#EXTINF:-1 tvg-id="tlr-tv-uhd" tvg-logo="https://logo.m3uassets.com/lrtv.png" group-title="México",TLR TV UHD
+http://iptvgo.cc/live/Will1/Will1/716760.m3u8
+#EXTINF:-1 tvg-id="tudn-hd" tvg-logo="https://logo.m3uassets.com/tudn.png" group-title="México",Tudn HD
+http://iptvgo.cc/live/Will1/Will1/716730.m3u8
+#EXTINF:-1 tvg-id="tudn-mexico-uhd" tvg-logo="https://logo.m3uassets.com/tudn.png" group-title="México",Tudn Mexico UHD
+http://iptvgo.cc/live/Will1/Will1/716589.m3u8
+#EXTINF:-1 tvg-id="tudn-uhd" tvg-logo="https://logo.m3uassets.com/tudn.png" group-title="México",Tudn UHD
+http://iptvgo.cc/live/Will1/Will1/716589.m3u8
+#EXTINF:-1 tvg-id="tvmas-xalapa-sdt" tvg-logo="https://images.viaway.com/6798977_640.png" group-title="México",Tvmás Xalapa SDT
+http://iptvgo.cc/live/Will1/Will1/716758.m3u8
+#EXTINF:-1 tvg-id="tvp-culiacan-hd" tvg-logo="https://logo.m3uassets.com/tvpculiacan.png" group-title="México",TVP Culiacán - (HD)
+http://iptvgo.cc/live/Will1/Will1/716850.m3u8
+#EXTINF:-1 tvg-id="ultra-clasico-hd" tvg-logo="https://logo.m3uassets.com/ultraclasico.png" group-title="México",Ultra Clasico HD
+http://iptvgo.cc/live/Will1/Will1/716754.m3u8
+#EXTINF:-1 tvg-id="ultra-hd" tvg-logo="https://logo.m3uassets.com/ultra.png" group-title="México",Ultra HD
+http://iptvgo.cc/live/Will1/Will1/716752.m3u8
+#EXTINF:-1 tvg-id="ultra-macho-hd" tvg-logo="https://logo.m3uassets.com/ultramacho.png" group-title="México",Ultra Macho (HD)
+http://iptvgo.cc/live/Will1/Will1/716753.m3u8
+#EXTINF:-1 tvg-id="ultra-mexico-hd" tvg-logo="https://logo.m3uassets.com/ultra.png" group-title="México",Ultra Mexico HD
+http://iptvgo.cc/live/Will1/Will1/716752.m3u8
+#EXTINF:-1 tvg-id="unicable" tvg-logo="https://logo.m3uassets.com/unicable.png" group-title="México",Unicable
+http://m3u.tvcluboficial.com/free/ReachBot/Kip/978.m3u8
+#EXTINF:-1 tvg-id="unicable-hd" tvg-logo="https://logo.m3uassets.com/unicable.png" group-title="México",Unicable HD
+http://iptvgo.cc/live/Will1/Will1/716851.m3u8
+#EXTINF:-1 tvg-id="unicable-hd-senal-2" tvg-logo="https://logo.m3uassets.com/unicable.png" group-title="México",Unicable HD · señal 2
+http://m3u.tvcluboficial.com/free/ReachBot/Kip/981.m3u8
+#EXTINF:-1 tvg-id="universal-channel-fhd" tvg-logo="https://logo.m3uassets.com/universalchannel.png" group-title="México",Universal Channel FHD
+http://iptvgo.cc/live/Will1/Will1/716653.m3u8
+#EXTINF:-1 tvg-id="universal-comedy-fhd" tvg-logo="https://logo.m3uassets.com/universalcomedy.png" group-title="México",Universal Comedy FHD
+http://iptvgo.cc/live/Will1/Will1/716649.m3u8
+#EXTINF:-1 tvg-id="universal-crime-fhd" tvg-logo="https://logo.m3uassets.com/universalcrime.png" group-title="México",Universal Crime FHD
+http://iptvgo.cc/live/Will1/Will1/716652.m3u8
+#EXTINF:-1 tvg-id="universal-premier-fhd" tvg-logo="https://logo.m3uassets.com/universalpremiere.png" group-title="México",Universal Premier FHD
+http://iptvgo.cc/live/Will1/Will1/716651.m3u8
+#EXTINF:-1 tvg-id="universal-reality-fhd" tvg-logo="https://logo.m3uassets.com/universalreality.png" group-title="México",Universal Reality FHD
+http://iptvgo.cc/live/Will1/Will1/716650.m3u8
+#EXTINF:-1 tvg-id="unotv-uhd" tvg-logo="https://logo.m3uassets.com/enotv.png" group-title="México",UnoTV UHD
+http://iptvgo.cc/live/Will1/Will1/716748.m3u8
+#EXTINF:-1 tvg-id="vh1-classic-mx" tvg-logo="https://logo.m3uassets.com/vh1.png" group-title="México",VH1 Classic MX
+http://iptvgo.cc/live/Will1/Will1/716603.m3u8
+#EXTINF:-1 tvg-id="vh1-mx-2" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/9/94/VH1_logonew.svg/1200px-VH1_logonew.svg.png" group-title="México",VH1 MX #2
+http://iptvgo.cc/live/Will1/Will1/716602.m3u8
+#EXTINF:-1 tvg-id="vision-tv-hd" tvg-logo="https://logo.m3uassets.com/sintv.png" group-title="México",Visión TV HD
+http://iptvgo.cc/live/Will1/Will1/716747.m3u8
+#EXTINF:-1 tvg-id="vix-premium-mundial-1" tvg-logo="https://www.izzigo.tv/images/repository/069/19855069-LOGO-m.png" group-title="México",ViX Premium Mundial 1
+http://iptvgo.cc/live/Will1/Will1/837285.m3u8
+#EXTINF:-1 tvg-id="vix-premium-mundial-2" tvg-logo="https://www.izzigo.tv/images/repository/069/19855069-LOGO-m.png" group-title="México",ViX Premium Mundial 2
+http://iptvgo.cc/live/Will1/Will1/837284.m3u8
+#EXTINF:-1 tvg-id="vix-premium-mundial-3" tvg-logo="https://www.izzigo.tv/images/repository/069/19855069-LOGO-m.png" group-title="México",ViX Premium Mundial 3
+http://iptvgo.cc/live/Will1/Will1/837283.m3u8
+#EXTINF:-1 tvg-id="vix-premium-mundial-4" tvg-logo="https://www.izzigo.tv/images/repository/069/19855069-LOGO-m.png" group-title="México",ViX Premium Mundial 4
+http://iptvgo.cc/live/Will1/Will1/837282.m3u8
+#EXTINF:-1 tvg-id="vix-premium-mundial-5" tvg-logo="https://www.izzigo.tv/images/repository/069/19855069-LOGO-m.png" group-title="México",ViX Premium Mundial 5
+http://iptvgo.cc/live/Will1/Will1/837281.m3u8
+#EXTINF:-1 tvg-id="vix-premium-mundial-6" tvg-logo="https://www.izzigo.tv/images/repository/069/19855069-LOGO-m.png" group-title="México",ViX Premium Mundial 6
+http://iptvgo.cc/live/Will1/Will1/837280.m3u8
+#EXTINF:-1 tvg-id="vix-premium-mundial-90" tvg-logo="https://www.izzigo.tv/images/repository/067/19855067-LOGO-m.png" group-title="México",ViX Premium Mundial 90
+http://iptvgo.cc/live/Will1/Will1/716587.m3u8
+#EXTINF:-1 tvg-id="vix-premium-mundial-91" tvg-logo="https://www.izzigo.tv/images/repository/067/19855067-LOGO-m.png" group-title="México",ViX Premium Mundial 91
+http://iptvgo.cc/live/Will1/Will1/716586.m3u8
+#EXTINF:-1 tvg-id="warner-channel-fhd" tvg-logo="https://logo.m3uassets.com/warnerchannel.png" group-title="México",WARNER Channel FHD
+http://iptvgo.cc/live/Will1/Will1/716648.m3u8
+#EXTINF:-1 tvg-id="wobi-mx" tvg-logo="https://logo.m3uassets.com/wobi.png" group-title="México",Wobi MX
+http://iptvgo.cc/live/Will1/Will1/716628.m3u8
+#EXTINF:-1 tvg-id="a-e" tvg-logo="https://logo.m3uassets.com/ae.png" group-title="México",A&E
+http://iptvgo.cc/live/Will1/Will1/716728.m3u8
+#EXTINF:-1 tvg-id="amc-hd" tvg-logo="https://logo.m3uassets.com/amc.png" group-title="México",AMC HD
+http://iptvgo.cc/live/Will1/Will1/716725.m3u8
+#EXTINF:-1 tvg-id="amc-series-hd" tvg-logo="https://logo.m3uassets.com/amc.png" group-title="México",AMC Series HD
+http://iptvgo.cc/live/Will1/Will1/716726.m3u8
+#EXTINF:-1 tvg-id="axn" tvg-logo="https://logo.m3uassets.com/axn.png" group-title="México",AXN
+http://iptvgo.cc/live/Will1/Will1/716723.m3u8
+#EXTINF:-1 tvg-id="az-cinema-hd" tvg-logo="https://logo.m3uassets.com/azcinema.png" group-title="México",Az Cinema HD
+http://iptvgo.cc/live/Will1/Will1/716840.m3u8
+#EXTINF:-1 tvg-id="az-cinema-mx-uhd" tvg-logo="https://logo.m3uassets.com/azcinema.png" group-title="México",Az Cinema MX UHD
+http://iptvgo.cc/live/Will1/Will1/716721.m3u8
+#EXTINF:-1 tvg-id="cine-estrella-uhd" tvg-logo="https://logo.m3uassets.com/estrella.png" group-title="México",Cine Estrella UHD
+http://iptvgo.cc/live/Will1/Will1/716797.m3u8
+#EXTINF:-1 tvg-id="cinecanal" tvg-logo="https://logo.m3uassets.com/cinecanal.png" group-title="México",Cinecanal \
+http://iptvgo.cc/live/Will1/Will1/716719.m3u8
+#EXTINF:-1 tvg-id="cinemax" tvg-logo="https://logo.m3uassets.com/cinemax.png" group-title="México",Cinemax
+http://iptvgo.cc/live/Will1/Will1/716718.m3u8
+#EXTINF:-1 tvg-id="de-pelicula" tvg-logo="https://logo.m3uassets.com/pelicula.png" group-title="México",DE Pelicula
+http://iptvgo.cc/live/Will1/Will1/716716.m3u8
+#EXTINF:-1 tvg-id="film-arts" tvg-logo="https://logo.m3uassets.com/filmarts.png" group-title="México",Film & Arts
+http://iptvgo.cc/live/Will1/Will1/716711.m3u8
+#EXTINF:-1 tvg-id="fx" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/e/e7/FXM_Logo.svg/1280px-FXM_Logo.svg.png" group-title="México",FX
+http://iptvgo.cc/live/Will1/Will1/716595.m3u8
+#EXTINF:-1 tvg-id="fx-fhd" tvg-logo="https://logo.m3uassets.com/fx.png" group-title="México",FX FHD
+http://iptvgo.cc/live/Will1/Will1/716710.m3u8
+#EXTINF:-1 tvg-id="fx-mx" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/e/e7/FXM_Logo.svg/1280px-FXM_Logo.svg.png" group-title="México",FX MX
+http://iptvgo.cc/live/Will1/Will1/716595.m3u8
+#EXTINF:-1 tvg-id="golden-edge-hd" tvg-logo="https://logo.m3uassets.com/goldenedge.png" group-title="México",Golden Edge HD
+http://iptvgo.cc/live/Will1/Will1/716792.m3u8
+#EXTINF:-1 tvg-id="golden-plus-hd" tvg-logo="https://logo.m3uassets.com/goldenplus.png" group-title="México",Golden Plus HD
+http://iptvgo.cc/live/Will1/Will1/716673.m3u8
+#EXTINF:-1 tvg-id="golden-premier-1" tvg-logo="https://logo.m3uassets.com/goldenpremier.png" group-title="México",Golden Premier 1
+http://iptvgo.cc/live/Will1/Will1/716708.m3u8
+#EXTINF:-1 tvg-id="golden-premier-2" tvg-logo="https://logo.m3uassets.com/goldenpremier.png" group-title="México",Golden Premier 2
+http://iptvgo.cc/live/Will1/Will1/716707.m3u8
+#EXTINF:-1 tvg-id="goldenuhd" tvg-logo="https://logo.iptveditor.com/golden.png" group-title="México",Goldenuhd
+http://iptvgo.cc/live/Will1/Will1/716790.m3u8
+#EXTINF:-1 tvg-id="hbo-west-fhd" tvg-logo="https://logo.m3uassets.com/hbo.png" group-title="México",HBO (West) FHD
+http://iptvgo.cc/live/Will1/Will1/716703.m3u8
+#EXTINF:-1 tvg-id="hbo-west-hd" tvg-logo="https://www.izzigo.tv/images/repository/150/6723150-LOGO-m.png" group-title="México",HBO (West) HD
+http://iptvgo.cc/live/Will1/Will1/716687.m3u8
+#EXTINF:-1 tvg-id="hbo-2-fhd" tvg-logo="https://logo.m3uassets.com/hbo2.png" group-title="México",HBO 2 FHD
+http://iptvgo.cc/live/Will1/Will1/716702.m3u8
+#EXTINF:-1 tvg-id="hbo-2-hd" tvg-logo="https://www.izzigo.tv/images/repository/172/16975172-LOGO-m.png" group-title="México",HBO 2 HD
+http://iptvgo.cc/live/Will1/Will1/716686.m3u8
+#EXTINF:-1 tvg-id="hbo-family-fhd" tvg-logo="https://logo.m3uassets.com/hbofamily.png" group-title="México",HBO Family FHD
+http://iptvgo.cc/live/Will1/Will1/716701.m3u8
+#EXTINF:-1 tvg-id="hbo-family-hd" tvg-logo="https://www.izzigo.tv/images/repository/799/9939799-LOGO-m.png" group-title="México",HBO Family HD
+http://iptvgo.cc/live/Will1/Will1/716684.m3u8
+#EXTINF:-1 tvg-id="hbo-fhd" tvg-logo="https://logo.m3uassets.com/hbo.png" group-title="México",HBO FHD
+http://iptvgo.cc/live/Will1/Will1/716704.m3u8
+#EXTINF:-1 tvg-id="hbo-hd" tvg-logo="https://www.izzigo.tv/images/repository/151/6723151-LOGO-m.png" group-title="México",HBO HD
+http://iptvgo.cc/live/Will1/Will1/716689.m3u8
+#EXTINF:-1 tvg-id="hbo-mosaico-fhd" tvg-logo="https://www.izzigo.tv/images/repository/929/256929-LOGO-m.png" group-title="México",HBO Mosaico FHD
+http://iptvgo.cc/live/Will1/Will1/716690.m3u8
+#EXTINF:-1 tvg-id="hbo-mosaico-hd" tvg-logo="https://logo.m3uassets.com/hbo.png" group-title="México",HBO Mosaico HD
+http://iptvgo.cc/live/Will1/Will1/716676.m3u8
+#EXTINF:-1 tvg-id="hbo-mundi-fhd" tvg-logo="https://logo.m3uassets.com/hbomundi.png" group-title="México",HBO Mundi FHD
+http://iptvgo.cc/live/Will1/Will1/716692.m3u8
+#EXTINF:-1 tvg-id="hbo-mundi-hd" tvg-logo="https://www.izzigo.tv/images/repository/737/9068737-LOGO-m.png" group-title="México",HBO Mundi HD
+http://iptvgo.cc/live/Will1/Will1/716678.m3u8
+#EXTINF:-1 tvg-id="hbo-plus-fhd" tvg-logo="https://logo.m3uassets.com/hboplus.png" group-title="México",HBO Plus FHD
+http://iptvgo.cc/live/Will1/Will1/716693.m3u8
+#EXTINF:-1 tvg-id="hbo-plus-hd" tvg-logo="https://www.izzigo.tv/images/repository/173/16975173-LOGO-m.png" group-title="México",HBO Plus HD
+http://iptvgo.cc/live/Will1/Will1/716679.m3u8
+#EXTINF:-1 tvg-id="hbo-pop-fhd" tvg-logo="https://www.izzigo.tv/images/repository/176/16975176-LOGO-m.png" group-title="México",HBO POP FHD
+http://iptvgo.cc/live/Will1/Will1/716691.m3u8
+#EXTINF:-1 tvg-id="hbo-pop-hd" tvg-logo="https://logo.m3uassets.com/hbopop.png" group-title="México",HBO POP HD
+http://iptvgo.cc/live/Will1/Will1/716677.m3u8
+#EXTINF:-1 tvg-id="hbo-signature-fhd" tvg-logo="https://logo.m3uassets.com/hbosignature.png" group-title="México",HBO Signature FHD
+http://iptvgo.cc/live/Will1/Will1/716700.m3u8
+#EXTINF:-1 tvg-id="hbo-signature-hd" tvg-logo="https://www.izzigo.tv/images/repository/148/6723148-LOGO-m.png" group-title="México",HBO Signature HD
+http://iptvgo.cc/live/Will1/Will1/716682.m3u8
+#EXTINF:-1 tvg-id="hbo-xtreme-fhd" tvg-logo="https://logo.m3uassets.com/hboxtreme.png" group-title="México",HBO Xtreme FHD
+http://iptvgo.cc/live/Will1/Will1/716697.m3u8
+#EXTINF:-1 tvg-id="hbo-xtreme-hd" tvg-logo="https://www.izzigo.tv/images/repository/742/9068742-LOGO-m.png" group-title="México",HBO Xtreme HD
+http://iptvgo.cc/live/Will1/Will1/716680.m3u8
+#EXTINF:-1 tvg-id="mytime-movie-network-mx-hd" tvg-logo="https://logo.m3uassets.com/mytimemovienetwork.png" group-title="México",MyTime Movie Network MX HD
+http://iptvgo.cc/live/Will1/Will1/716782.m3u8
+#EXTINF:-1 tvg-id="sony-channel-fhd" tvg-logo="https://logo.m3uassets.com/sonychannel.png" group-title="México",Sony Channel FHD
+http://iptvgo.cc/live/Will1/Will1/716669.m3u8
+#EXTINF:-1 tvg-id="sony-movies-fhd" tvg-logo="https://logo.m3uassets.com/sonymovies.png" group-title="México",Sony Movies FHD
+http://iptvgo.cc/live/Will1/Will1/716667.m3u8
+#EXTINF:-1 tvg-id="space-fhd" tvg-logo="https://logo.m3uassets.com/space.png" group-title="México",Space FHD
+http://iptvgo.cc/live/Will1/Will1/716665.m3u8
+#EXTINF:-1 tvg-id="star-channel-fhd" tvg-logo="https://logo.m3uassets.com/starchannel.png" group-title="México",STAR Channel FHD
+http://iptvgo.cc/live/Will1/Will1/716664.m3u8
+#EXTINF:-1 tvg-id="star-cinema-fhd" tvg-logo="https://logo.m3uassets.com/starcinema.png" group-title="México",Star Cinema FHD
+http://iptvgo.cc/live/Will1/Will1/716663.m3u8
+#EXTINF:-1 tvg-id="tnt-fhd" tvg-logo="https://logo.m3uassets.com/tnt.png" group-title="México",TNT FHD
+http://iptvgo.cc/live/Will1/Will1/716658.m3u8
+#EXTINF:-1 tvg-id="tnt-hd" tvg-logo="https://logo.m3uassets.com/tnt.png" group-title="México",TNT HD
+http://iptvgo.cc/live/Will1/Will1/7701.m3u8
+#EXTINF:-1 tvg-id="tnt-novelas-fhd" tvg-logo="https://logo.m3uassets.com/tnt.png" group-title="México",TNT Novelas FHD
+http://iptvgo.cc/live/Will1/Will1/716657.m3u8
+#EXTINF:-1 tvg-id="tnt-novelas-hd" tvg-logo="https://logo.m3uassets.com/tntnovelas.png" group-title="México",TNT Novelas HD
+http://iptvgo.cc/live/Will1/Will1/7700.m3u8
+#EXTINF:-1 tvg-id="tnt-series-fhd" tvg-logo="https://logo.m3uassets.com/tntseries.png" group-title="México",TNT Series FHD
+http://iptvgo.cc/live/Will1/Will1/716655.m3u8
+#EXTINF:-1 tvg-id="tnt-series-hd" tvg-logo="https://logo.m3uassets.com/tntseries.png" group-title="México",TNT Series HD
+http://iptvgo.cc/live/Will1/Will1/716656.m3u8
+#EXTINF:-1 tvg-id="ultra-cine-hd" tvg-logo="https://logo.m3uassets.com/ultracine.png" group-title="México",Ultra Cine HD
+http://iptvgo.cc/live/Will1/Will1/716755.m3u8
+#EXTINF:-1 tvg-id="cartoon-network" tvg-logo="https://logo.m3uassets.com/cartoonnetwork.png" group-title="México",Cartoon Network
+http://iptvgo.cc/live/Will1/Will1/7867.m3u8
+#EXTINF:-1 tvg-id="cartoon-network-mx-uhd" tvg-logo="https://logo.m3uassets.com/cartoonnetwork.png" group-title="México",Cartoon Network MX UHD
+http://iptvgo.cc/live/Will1/Will1/716626.m3u8
+#EXTINF:-1 tvg-id="cartoonito-hd-mx" tvg-logo="https://logo.m3uassets.com/cartoonito.png" group-title="México",Cartoonito HD MX
+http://iptvgo.cc/live/Will1/Will1/716625.m3u8
+#EXTINF:-1 tvg-id="discovery-kids-fhd" tvg-logo="https://logo.m3uassets.com/discoverykids.png" group-title="México",Discovery Kids FHD
+http://iptvgo.cc/live/Will1/Will1/716624.m3u8
+#EXTINF:-1 tvg-id="disney-channel-mx-hd" tvg-logo="https://logo.m3uassets.com/disneychannel.png" group-title="México",Disney Channel MX HD
+http://iptvgo.cc/live/Will1/Will1/716623.m3u8
+#EXTINF:-1 tvg-id="disney-xd-mx" tvg-logo="https://logo.m3uassets.com/disneyxd.png" group-title="México",Disney XD MX
+http://iptvgo.cc/live/Will1/Will1/716620.m3u8
+#EXTINF:-1 tvg-id="nick-jr" tvg-logo="https://www.izzigo.tv/images/repository/181/16975181-LOGO-m.png" group-title="México",Nick Jr
+http://iptvgo.cc/live/Will1/Will1/716618.m3u8
+#EXTINF:-1 tvg-id="nickelodeon" tvg-logo="https://logo.m3uassets.com/nicktoons.png" group-title="México",Nickelodeon
+http://iptvgo.cc/live/Will1/Will1/716617.m3u8
+#EXTINF:-1 tvg-id="tooncast-hd-mx" tvg-logo="https://logo.m3uassets.com/tooncast.png" group-title="México",Tooncast HD MX
+http://iptvgo.cc/live/Will1/Will1/716614.m3u8
+#EXTINF:-1 tvg-id="bitme-mx-uhd" tvg-logo="https://logo.m3uassets.com/bitme.png" group-title="México",Bitme MX UHD
+http://iptvgo.cc/live/Will1/Will1/716830.m3u8
+#EXTINF:-1 tvg-id="bitme-uhd" tvg-logo="https://logo.m3uassets.com/bitme.png" group-title="México",Bitme UHD
+http://iptvgo.cc/live/Will1/Will1/716830.m3u8
+#EXTINF:-1 tvg-id="bandamax" tvg-logo="https://logo.m3uassets.com/bandamax.png" group-title="México",Bandamax
+http://iptvgo.cc/live/Will1/Will1/716607.m3u8
+#EXTINF:-1 tvg-id="bandamax-mx" tvg-logo="https://logo.m3uassets.com/bandamax.png" group-title="México",Bandamax MX
+http://iptvgo.cc/live/Will1/Will1/716607.m3u8
+#EXTINF:-1 tvg-id="bandamax-uhd" tvg-logo="https://logo.m3uassets.com/bandamax.png" group-title="México",Bandamax UHD
+http://iptvgo.cc/live/Will1/Will1/716831.m3u8
+#EXTINF:-1 tvg-id="mtv-hd" tvg-logo="https://logo.m3uassets.com/mtvlive.png" group-title="México",MTV HD
+http://iptvgo.cc/live/Will1/Will1/716606.m3u8
+#EXTINF:-1 tvg-id="telehit-musica" tvg-logo="https://logo.m3uassets.com/telehitmusica.png" group-title="México",Telehit Música
+http://iptvgo.cc/live/Will1/Will1/716604.m3u8
+#EXTINF:-1 tvg-id="discovery-channel" tvg-logo="https://logo.m3uassets.com/discoverychannel.png" group-title="México",Discovery Channel
+http://iptvgo.cc/live/Will1/Will1/716646.m3u8
+#EXTINF:-1 tvg-id="discovery-home-health-fhd" tvg-logo="https://logo.m3uassets.com/discoveryhomehealth.png" group-title="México",Discovery Home & Health FHD
+http://iptvgo.cc/live/Will1/Will1/716647.m3u8
+#EXTINF:-1 tvg-id="discovery-science-fhd" tvg-logo="https://logo.m3uassets.com/discoveryscience.png" group-title="México",Discovery Science FHD
+http://iptvgo.cc/live/Will1/Will1/716645.m3u8
+#EXTINF:-1 tvg-id="discovery-theater-fhd" tvg-logo="https://logo.m3uassets.com/discoverytheater.png" group-title="México",Discovery Theater FHD
+http://iptvgo.cc/live/Will1/Will1/716635.m3u8
+#EXTINF:-1 tvg-id="discovery-turbo-fhd" tvg-logo="https://logo.m3uassets.com/discoveryturbo.png" group-title="México",Discovery Turbo FHD
+http://iptvgo.cc/live/Will1/Will1/716634.m3u8
+#EXTINF:-1 tvg-id="discovery-world-fhd" tvg-logo="https://logo.m3uassets.com/discoveryworld.png" group-title="México",Discovery World FHD
+http://iptvgo.cc/live/Will1/Will1/716644.m3u8
+#EXTINF:-1 tvg-id="food-network-fhd" tvg-logo="https://logo.m3uassets.com/foodnetwork.png" group-title="México",Food Network FHD
+http://iptvgo.cc/live/Will1/Will1/716642.m3u8
+#EXTINF:-1 tvg-id="history-channel-mx" tvg-logo="https://logo.m3uassets.com/historychannel.png" group-title="México",History Channel MX
+http://iptvgo.cc/live/Will1/Will1/716631.m3u8
+#EXTINF:-1 tvg-id="love-nature" tvg-logo="https://logo.m3uassets.com/lovenature.png" group-title="México",Love Nature
+http://iptvgo.cc/live/Will1/Will1/716639.m3u8
+#EXTINF:-1 tvg-id="love-nature-mx" tvg-logo="https://logo.m3uassets.com/lovenature.png" group-title="México",Love Nature MX
+http://iptvgo.cc/live/Will1/Will1/716639.m3u8
+#EXTINF:-1 tvg-id="ewtn-hd" tvg-logo="https://logo.m3uassets.com/ewtn.png" group-title="México",Ewtn HD
+http://iptvgo.cc/live/Will1/Will1/716793.m3u8
